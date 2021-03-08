@@ -2,7 +2,7 @@
 
 ## Member
 
-<table>
+<table align = "center">
     <thead>
         <th align = "center">이수정</th>
         <th align = "center">남태우</th>
