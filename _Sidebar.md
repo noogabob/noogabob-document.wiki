@@ -5,8 +5,8 @@
 
 ## 📝  프로젝트 설계
 [기획서]()  
-[DB Schema](https://github.com/noogabob/noogabob-document/wiki/DB_Schema)  
-[API 문서]()  
+[DB Schema]()  
+[API 문서](https://github.com/noogabob/noogabob-document/wiki/API_%EB%AC%B8%EC%84%9C)  
 [기술 스택]()  
 
 
