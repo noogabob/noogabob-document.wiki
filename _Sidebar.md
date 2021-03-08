@@ -4,10 +4,10 @@
 
 
 ## 📝  프로젝트 설계
-[기획서]()
-[DB Schema]()
-[API 문서]()
-[기술 스택]()
+[기획서]()  
+[DB Schema]()  
+[API 문서]()  
+[기술 스택]()  
 
 
 ## ⭐️  trouble shooting
