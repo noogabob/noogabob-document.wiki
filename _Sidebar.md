@@ -2,8 +2,15 @@
 
 [Home](https://github.com/noogabob/noogabob-document/wiki)
 
+## 💡  Rule
+
+[의사소통]()
+[커밋 컨벤션]()
+[코딩 컨벤션]()
+[브랜치 관리]()
 
 ## 📝  프로젝트 설계
+
 [기획서]()  
 [DB Schema](https://github.com/noogabob/noogabob-document/wiki/DB_Schema)  
 [API 문서](https://github.com/noogabob/noogabob-document/wiki/API_%EB%AC%B8%EC%84%9C)  
