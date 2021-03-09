@@ -2,12 +2,18 @@
 
 [Home](https://github.com/noogabob/noogabob-document/wiki)
 
-## 💡  Rule
+## 💡  Ground Rule
 
 [의사소통]()  
 [커밋 컨벤션]()  
 [코딩 컨벤션]()  
 [브랜치 관리]()  
+
+## 📔  스크럼 기록
+
+[week1]()
+[week2]()
+[week3]()
 
 ## 📝  프로젝트 설계
 
