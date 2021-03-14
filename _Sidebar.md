@@ -1,6 +1,6 @@
-## 🏠  Home
+## 🏠  소개
 
-[Home](https://github.com/noogabob/noogabob-document/wiki)
+[우리들은](https://github.com/noogabob/noogabob-document/wiki)
 
 ## 💡  Ground Rule
 
