@@ -5,7 +5,7 @@
 
 ## 💡  Ground Rule
 
-[의사소통]()  
+[의사소통](https://github.com/noogabob/noogabob-document/wiki/의사소통)  
 [커밋 컨벤션]()  
 [코딩 컨벤션]()  
 [브랜치 관리]()  
