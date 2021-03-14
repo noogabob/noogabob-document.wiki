@@ -1,7 +1,7 @@
 ## 🏠  소개
 
 [우리들은](https://github.com/noogabob/noogabob-document/wiki/%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%80)<br>
-[개요](https://github.com/noogabob/noogabob-document/wiki/%EA%B0%9C%EC%9A%94)
+[아이디어](https://github.com/noogabob/noogabob-document/wiki/아이디어)
 
 ## 💡  Ground Rule
 
