@@ -1,1 +1,1 @@
-Welcome to the noogabob-document wiki!
+누가밥 위키입니다. 오른쪽 메뉴를 이용해주세요!
