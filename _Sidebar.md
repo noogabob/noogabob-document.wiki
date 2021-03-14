@@ -10,6 +10,13 @@
 [코딩 컨벤션]()  
 [브랜치 관리]()  
 
+## 📝  프로젝트 설계
+
+[기획서]()  
+[DB Schema](https://github.com/noogabob/noogabob-document/wiki/DB_Schema)  
+[API 문서](https://github.com/noogabob/noogabob-document/wiki/API_%EB%AC%B8%EC%84%9C)  
+[기술 스택]()  
+
 ## 📔  회의록
 
 [2020-11-14]()  
@@ -24,14 +31,6 @@
 [2020-02-08]()  
 [2020-02-15]()  
 [2020-02-22]()  
-
-## 📝  프로젝트 설계
-
-[기획서]()  
-[DB Schema](https://github.com/noogabob/noogabob-document/wiki/DB_Schema)  
-[API 문서](https://github.com/noogabob/noogabob-document/wiki/API_%EB%AC%B8%EC%84%9C)  
-[기술 스택]()  
-
 
 ## ⭐️  trouble shooting
 
